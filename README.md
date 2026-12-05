@@ -46,6 +46,22 @@ the Kyiv skyline, adds Sarov to the ALSO list (replacing Ghana leaders),
 and marks the masthead FINAL EDITION with bold time tokens in the
 timeline strip. The 13-card consensus and the 32-story model stay.
 
+v6 (5 Dec) builds on v5, which regressed 366 → 1,539/15,496 (judge
+978,442). Diagnosis from the fresh leaderboard + 13 artifacts: the
+regression is mostly noise + field growth (both v4 and v5 are 12-0; the
+3,737-point gap sits inside the ±8k rating interval; 2,434 of 15,496
+entries are 12-0, so rank among them is driven by opponent strength).
+But the board moved: the new #1 (42 stories) and #2 (35) displaced the
+old #1, and they promote Bolton and the Tunisia boat (23 dead, 4
+children — a story our page did not carry at all) to cards, reframe the
+AI-stock rout as its own card, and put a data chip on (almost) every
+card. v6 keeps v5's fixes and promotes Tunisia + Bolton to cards 12–13
+(demoting Chameleone + Woolworths to ALSO), reframes card 8 as the AI
+rout, completes the chips (11 of 13), rebuilds the numbers strip as a
+card-indexed list (13 / 6.00% / 62 / −5.01% / −6K / 23), and moves
+Bitcoin from the DATE CHECK to ALSO — the $42,000 low printed 23:05 UTC
+Fri 4 Dec (Binance), so it is a 4 Dec event. Still 32 stories.
+
 `main.ts` copies the pre-drawn `entry.png` (1024×1024, deterministic) to
 `$MAKEFUN_OUTPUT_DIR/entry.png`, verifying size, PNG magic bytes and the
 1024×1024 IHDR dimensions.
