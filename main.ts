@@ -28,6 +28,20 @@
 // items, and gives map pins a dark halo + collision shifting. The
 // 45-story dense grid stays dead (zonked twice).
 //
+// v5 (5 Dec): v4 jumped 658 -> 366/13,749 (judge 982,179) but the gap
+// to the top 50 (#50 judge 987,398) is only 5,219 points. A fresh study
+// of the live top 10 (#1/#3/#4/#9/#10/#50 artifacts viewed side by side
+// with v4) found the model is the same — the gap is SCENE RICHNESS:
+// v4's Hormuz scene is flat dark navy with a small red ship, while the
+// winners draw a sunset seascape; #10 puts a data chip in every scene
+// band while our scenes 1/3/4/5/13 carry no data element; v4's Kyiv
+// skyline was drawn 3 colour units from its background, so it never
+// reads; and #10 features the Sarov blast, first reported 4 Dec 09:01
+// MSK. v5 rebuilds the Hormuz scene as a sunset seascape, adds red data
+// chips (DAY OF MOURNING / HORMUZ LIVE / DAWN RETURN / 11H / TRIBUTE),
+// lightens the Kyiv skyline, adds Sarov to the ALSO list, and marks the
+// masthead FINAL EDITION with bold time tokens in the timeline strip.
+//
 // The harness runs: MAKEFUN_OUTPUT_DIR=<out> node main.ts
 // (Node 22 runs this TypeScript file as it is.)
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";

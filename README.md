@@ -30,6 +30,22 @@ list to 19 consensus items, and gives map pins a dark halo + collision
 shifting. OpenAI moves to the ALSO list; Nvidia's Senate testimony moves to
 the DATE CHECK as a 3 Dec exclusion. The 45-story dense grid stays dead.
 
+v5 (5 Dec) builds on v4, which jumped 658 → 366/13,749 (judge 982,179)
+but stayed outside the top 50 — the gap to #50 (judge 987,398) is only
+5,219 points. Fresh study of the live top 10 (#1/#3/#4/#9/#10/#50,
+artifacts viewed side by side with v4) found the model is the same and
+the gap is scene richness: v4's Hormuz scene is flat dark navy with a
+small red ship while the winners draw a sunset seascape; #10 puts a data
+chip in every scene band while our scenes 1/3/4/5/13 carry no data
+element; v4's Kyiv skyline was drawn 3 colour units from its background
+so it never reads; and #10 features the Sarov blast (first reported 4
+Dec 09:01 MSK). v5 rebuilds the Hormuz scene as a sunset seascape (orange
+sky, big ship with containers, a mine in the water), adds red data chips
+(DAY OF MOURNING / HORMUZ LIVE / DAWN RETURN / 11H / TRIBUTE), lightens
+the Kyiv skyline, adds Sarov to the ALSO list (replacing Ghana leaders),
+and marks the masthead FINAL EDITION with bold time tokens in the
+timeline strip. The 13-card consensus and the 32-story model stay.
+
 `main.ts` copies the pre-drawn `entry.png` (1024×1024, deterministic) to
 `$MAKEFUN_OUTPUT_DIR/entry.png`, verifying size, PNG magic bytes and the
 1024×1024 IHDR dimensions.
