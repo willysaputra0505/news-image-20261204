@@ -13,6 +13,21 @@
 // It is drawn offline, deterministically, by generate_poster.py (PIL);
 // this entrypoint only copies it to the harness output directory.
 //
+// v4 (5 Dec): v3 jumped 11,570 -> 658/13,499 but is still outside the
+// top 50. Fresh study of the live top 10 (#1, #2, #7, #8, #49, #50
+// artifacts viewed side by side with v3) found the gaps: v3's scenes
+// were drawn at small-card scale and left the big cards mostly empty;
+// v3 had no UTC timeline strip (winners #2/#7/#50 all have one); its
+// big 13 included Sarov + Nvidia-smuggled (a 3 Dec story) instead of
+// the consensus Woolworths 14M breach, Italy 24-hour strike and
+// Kampala's farewell to Chameleone; its DATE CHECK listed only 3
+// excluded items (winners list 7-8); its ALSO list had shaky items.
+// v4 rewrites every scene to scale with the scene box, adds the
+// "THE DAY IN UTC" strip, swaps to the consensus 13, expands the DATE
+// CHECK to 8 items on two lines, audits the ALSO list to 19 consensus
+// items, and gives map pins a dark halo + collision shifting. The
+// 45-story dense grid stays dead (zonked twice).
+//
 // The harness runs: MAKEFUN_OUTPUT_DIR=<out> node main.ts
 // (Node 22 runs this TypeScript file as it is.)
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
